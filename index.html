@@ -56,6 +56,31 @@
     <div id="confetti-layer" class="confetti-layer"></div>
 
     <script id="books-json" type="application/json">
+{
+  "mom": {
+    "theme": "mom-theme",
+    "pages": [
+      "./mom/cover.png",
+      "./mom/page1.png",
+      "./mom/page2.png",
+      "./mom/page3.png",
+      "./mom/page4.png",
+      "./mom/ending.png"
+    ]
+  },
+  "dad": {
+    "theme": "dad-theme",
+    "pages": [
+      "./dad/cover.png",
+      "./dad/page1.png",
+      "./dad/page2.png",
+      "./dad/page3.png",
+      "./dad/page4.png",
+      "./dad/ending.png"
+    ]
+  }
+}
+</script>
     <script>
         const booksData = JSON.parse(document.getElementById("books-json").textContent);
         let currentBook = null;
